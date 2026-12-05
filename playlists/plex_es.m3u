@@ -99,6 +99,10 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-67200026769d5ec4bf51d63e.m3u8
 https://jmp2.uk/plex-643054b1fc3be59477853717-69a1fe1b0f8d297b3f6ac0f0.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-66840707cd6f1d3940941153" tvg-id="643054b1fc3be59477853717-66840707cd6f1d3940941153" tvg-chno="" tvg-name="Curro Jimenez" tvg-logo="https://provider-static.plex.tv/epg/cms/production/69a3e9ee-ac42-4afd-970d-f8c7a7caad63/Runtime_ES_Curro_Jimenez_Dark_Mode_Logordx.png" group-title="Classic TV",Curro Jimenez
 https://jmp2.uk/plex-643054b1fc3be59477853717-66840707cd6f1d3940941153.m3u8
+#EXTINF:-1 channel-id="643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5" tvg-id="643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Uncategorized",Daystar Español
+https://jmp2.uk/plex-643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5.m3u8
+#EXTINF:-1 channel-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Uncategorized",Daystar Television Network
+https://jmp2.uk/plex-643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-6674b68af04cf4bb9233c916" tvg-id="643054b1fc3be59477853717-6674b68af04cf4bb9233c916" tvg-chno="" tvg-name="Death Valley Days" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f2194eb4-c78d-4502-a3ab-616eb2624c7d/FilmRise_DeathValleyDays_White_LogoRDX.png" group-title="Classic TV",Death Valley Days
 https://jmp2.uk/plex-643054b1fc3be59477853717-6674b68af04cf4bb9233c916.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-6449369eb3ff17382cae5801" tvg-id="643054b1fc3be59477853717-6449369eb3ff17382cae5801" tvg-chno="" tvg-name="Dick Van Dyke" tvg-logo="https://provider-static.plex.tv/epg/cms/production/03fe73df-6585-49b7-bdd5-5ea605c4086f/FilmRise_DickVanDykeShow_Logo_Color.png" group-title="Classic TV",Dick Van Dyke
@@ -495,6 +499,8 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-5f0ff266d71dcb00449ec030.m3u8
 https://jmp2.uk/plex-643054b1fc3be59477853717-66ea196ac24d95b51b7cd18b.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-6880001d015fe7e375a1a0a8" tvg-id="643054b1fc3be59477853717-6880001d015fe7e375a1a0a8" tvg-chno="" tvg-name="Wedotv Amor Piel Salvaje" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7aa34d17-de26-4b64-b4cc-628d572de91f/PielLight_Logo__1_.png" group-title="Uncategorized",Wedotv Amor Piel Salvaje
 https://jmp2.uk/plex-643054b1fc3be59477853717-6880001d015fe7e375a1a0a8.m3u8
+#EXTINF:-1 channel-id="643054b1fc3be59477853717-6b058defe15be785f72934c6" tvg-id="643054b1fc3be59477853717-6b058defe15be785f72934c6" tvg-chno="" tvg-name="Wedotv Cars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ebe8c6d9-11d6-4f28-a0c8-59279bc08e16/wedocars_red_white_logo.png" group-title="Uncategorized",Wedotv Cars
+https://jmp2.uk/plex-643054b1fc3be59477853717-6b058defe15be785f72934c6.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-60d4edddb2fdec002c141135" tvg-id="643054b1fc3be59477853717-60d4edddb2fdec002c141135" tvg-chno="" tvg-name="WildEarth" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" group-title="Nature & Travel",WildEarth
 https://jmp2.uk/plex-643054b1fc3be59477853717-60d4edddb2fdec002c141135.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-68645f7c1a2f321847ec0393" tvg-id="643054b1fc3be59477853717-68645f7c1a2f321847ec0393" tvg-chno="" tvg-name="Wineman" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9a15a24f-c9ae-40f1-b9e5-16a95f4b650c/Wineman_whiteRDX.png" group-title="Uncategorized",Wineman
